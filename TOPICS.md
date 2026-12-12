@@ -12,10 +12,10 @@ butterfly, zebra/horsefly, hummingbird, starling murmuration, whale blow, giraff
 | 1 | Cheetah | Why can the fastest land animal only run for about thirty seconds? | Pixabay live-action, 4K, 6 clips | built, awaiting upload |
 | 2 | Chameleon | Why does a chameleon change colour? | Pixabay live-action | candidates listed |
 | 3 | Spider | Why doesn't a spider stick to its own web? | Pixabay live-action | candidates listed |
-| 4 | Bat | How does a bat hunt in total darkness? | Pixabay live-action | candidates listed |
-| 5 | Starfish | How does a starfish eat with no mouth? | Pixabay live-action | candidates listed |
+| 4 | Bat | How does a bat hunt in total darkness? | No usable free footage (Pixabay returns Halloween graphics and AI renders; the only live clips are a silhouette and a distant flock) | no free footage, replaced |
+| 5 | Starfish | How does a starfish eat with no mouth? | No usable free footage (Pixabay returns beach decor and 3D renders) | no free footage, replaced |
 | 6 | Honey bee | How does one bee tell ten thousand others where the flowers are? | Pixabay live-action | candidates listed |
-| 7 | Penguin | How do penguins survive minus forty without freezing? | Pixabay live-action / Commons CC0 | candidates listed |
+| 7 | Penguin | How do penguins survive minus forty without freezing? | Pixabay live-action, 5 clips | built, awaiting upload |
 | 8 | Axolotl | What animal can regrow its own brain? | Pixabay live-action only (most axolotl clips are AI) | needs care |
 | 9 | Chameleon / replacement | — | — | — |
 
