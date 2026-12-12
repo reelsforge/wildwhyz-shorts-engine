@@ -68,8 +68,12 @@ def resumable_upload(path, token, metadata):
         },
         method="POST",
     )
-    with urllib.request.urlopen(start, timeout=60) as r:
-        session = r.headers["Location"]
+    try:
+        with urllib.request.urlopen(start, timeout=60) as r:
+            session = r.headers["Location"]
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        sys.exit(f"upload init refused: {e.code} {body[:800]}\nmetadata sent: {json.dumps(metadata)[:800]}")
 
     sent = 0
     with open(path, "rb") as f:
