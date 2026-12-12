@@ -56,7 +56,7 @@ jobs:
           DESC: ${{ inputs.description_text }}
         run: |
           mkdir -p work
-          printf '%s' "$DESC" > work/description.txt
+          printf '%b' "$DESC" > work/description.txt
           wc -c work/description.txt
 
       - name: Upload and schedule
