@@ -1,6 +1,9 @@
 name: Upload a scheduled Short
 
 # One Short per run, scheduled at the 19:00 IST slot.
+# The video is NOT committed to the repo. It is a release asset on this repo (or any
+# direct URL), and the job downloads it first, so nothing depends on a runner-local file.
+#
 # Credentials come from repository secrets and are never written to disk:
 #   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN
 # Optional guard: YOUTUBE_CHANNEL_ID (the WildWhyz channel id) so a token for the
@@ -9,14 +12,14 @@ name: Upload a scheduled Short
 on:
   workflow_dispatch:
     inputs:
-      video_path:
-        description: "Path to the mp4 inside the repo (e.g. out/cheetah.mp4)"
+      asset_url:
+        description: "Direct download URL for the mp4 (release asset URL works)"
         required: true
       title:
         description: "Video title"
         required: true
-      description_file:
-        description: "Path to a UTF-8 text file holding the description"
+      description_text:
+        description: "Full description text (multiline allowed)"
         required: true
       tags:
         description: "Comma-separated tags"
@@ -39,6 +42,23 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Fetch the video
+        run: |
+          set -euo pipefail
+          mkdir -p work
+          curl -fL --retry 3 --retry-delay 5 -o work/short.mp4 "${{ inputs.asset_url }}"
+          ls -l work/short.mp4
+          # refuse anything that is not a real mp4
+          head -c 12 work/short.mp4 | od -c | head -1
+
+      - name: Write the description
+        env:
+          DESC: ${{ inputs.description_text }}
+        run: |
+          mkdir -p work
+          printf '%s' "$DESC" > work/description.txt
+          wc -c work/description.txt
+
       - name: Upload and schedule
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -47,13 +67,9 @@ jobs:
           YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
         run: |
           python3 upload_short.py \
-            --file "${{ inputs.video_path }}" \
+            --file work/short.mp4 \
             --title "${{ inputs.title }}" \
-            --description-file "${{ inputs.description_file }}" \
+            --description-file work/description.txt \
             --tags "${{ inputs.tags }}" \
             --publish-at "${{ inputs.publish_at }}" \
             --channel-id "${YOUTUBE_CHANNEL_ID:-}"
-
-      - name: Report
-        if: always()
-        run: echo "run finished at $(date -u +%FT%TZ)"
