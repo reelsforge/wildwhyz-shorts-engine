@@ -59,7 +59,7 @@ jobs:
           while read -r id; do
             curl -sS -H "Authorization: Bearer $AT" \
               "https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=$id" \
-              | jq -r '.items[0] | "\(.id) | \(.status.privacyStatus) | publishAt=\(.status.publishAt // "-") | \(.snippet.title)"'
+              | jq -r '.items[0] | "\(.id) | \(.status.privacyStatus) | publishAt=\(.status.publishAt // "-") | \(.snippet.title) | descChars=\(.snippet.description|length) | descLines=\(.snippet.description|split("\n")|length)"'
           done < ids.txt
 
       - name: Rewrite one description
