@@ -1,0 +1,23 @@
+# Topic list
+
+Used already on the channel (do not repeat): mudskipper, cuttlefish, common swift,
+gecko, woodpecker, wombat, electric eel, archerfish, hagfish, mantis shrimp,
+trap-jaw ant, swimming sea cucumber, deep-sea jelly, capybara, octopus, orca,
+butterfly, zebra/horsefly, hummingbird, starling murmuration, whale blow, giraffe neck.
+
+## Queued for the rebuild
+
+| # | Topic | The question it opens with | Footage | State |
+|---|-------|---------------------------|---------|-------|
+| 1 | Cheetah | Why can the fastest land animal only run for about thirty seconds? | Pixabay live-action, 4K, 6 clips | built, awaiting upload |
+| 2 | Chameleon | Why does a chameleon change colour? | Pixabay live-action | candidates listed |
+| 3 | Spider | Why doesn't a spider stick to its own web? | Pixabay live-action | candidates listed |
+| 4 | Bat | How does a bat hunt in total darkness? | Pixabay live-action | candidates listed |
+| 5 | Starfish | How does a starfish eat with no mouth? | Pixabay live-action | candidates listed |
+| 6 | Honey bee | How does one bee tell ten thousand others where the flowers are? | Pixabay live-action | candidates listed |
+| 7 | Penguin | How do penguins survive minus forty without freezing? | Pixabay live-action / Commons CC0 | candidates listed |
+| 8 | Axolotl | What animal can regrow its own brain? | Pixabay live-action only (most axolotl clips are AI) | needs care |
+| 9 | Chameleon / replacement | — | — | — |
+
+Rejected: tardigrade. Pixabay's clips are 3D renders, and the only real Commons
+footage is dim microscopy where the animal is unreadable. Real footage or nothing.
