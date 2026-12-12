@@ -1,0 +1,59 @@
+name: Upload a scheduled Short
+
+# One Short per run, scheduled at the 19:00 IST slot.
+# Credentials come from repository secrets and are never written to disk:
+#   YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN
+# Optional guard: YOUTUBE_CHANNEL_ID (the WildWhyz channel id) so a token for the
+# wrong channel fails before anything is uploaded.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_path:
+        description: "Path to the mp4 inside the repo (e.g. out/cheetah.mp4)"
+        required: true
+      title:
+        description: "Video title"
+        required: true
+      description_file:
+        description: "Path to a UTF-8 text file holding the description"
+        required: true
+      tags:
+        description: "Comma-separated tags"
+        required: false
+        default: ""
+      publish_at:
+        description: "RFC3339 with offset, e.g. 2026-12-14T19:00:00+05:30"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Upload and schedule
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CHANNEL_ID: ${{ secrets.YOUTUBE_CHANNEL_ID }}
+        run: |
+          python3 upload_short.py \
+            --file "${{ inputs.video_path }}" \
+            --title "${{ inputs.title }}" \
+            --description-file "${{ inputs.description_file }}" \
+            --tags "${{ inputs.tags }}" \
+            --publish-at "${{ inputs.publish_at }}" \
+            --channel-id "${YOUTUBE_CHANNEL_ID:-}"
+
+      - name: Report
+        if: always()
+        run: echo "run finished at $(date -u +%FT%TZ)"
