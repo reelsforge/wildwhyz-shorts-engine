@@ -1,0 +1,84 @@
+{
+ "slug": "penguin",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {
+   "sentences": [
+    "It is forty degrees below zero, the wind is screaming, and this bird is standing in it on bare feet. How does it not freeze?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_5.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "The feathers come first. An emperor penguin packs around a hundred of them into every square centimetre, over a layer of down and a thick sheet of fat."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_4.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "But the real trick is the huddle. Thousands of birds press together, and the middle of that crowd can sit thirty degrees warmer than the air outside.",
+    "That is a difference you could feel across a room."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_1.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "Which means the birds in the middle would cook, and the birds on the edge would freeze. So the huddle moves, one tiny shuffle at a time, rolling itself inside out."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_1.mp4",
+     "start": 5.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "And in the legs, arteries leaving the body warm the blood coming back up from the feet, so the feet stay just above freezing and almost no heat escapes."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_2.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "Bare skin on ice, all night, and no frostbite. What would you need to last a night out there?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/penguin_2.mp4",
+     "start": 4.0
+    }
+   ]
+  }
+ ],
+ "title": "How Do Penguins Survive Minus 40 Without Freezing?",
+ "description": "placeholder",
+ "tags": [
+  "penguin",
+  "antarctica",
+  "animal facts",
+  "science"
+ ]
+}

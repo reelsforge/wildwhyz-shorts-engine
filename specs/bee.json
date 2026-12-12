@@ -1,0 +1,96 @@
+{
+ "slug": "bee",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {
+   "sentences": [
+    "A honeybee has just found a field of flowers three kilometres away. How does she tell ten thousand others exactly where to fly?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_3.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "She cannot point. She cannot speak. So she dances."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_0.mp4",
+     "start": 1.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "Inside the hive, in total darkness, she climbs onto the vertical comb and starts to run."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_2.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "A straight line, waggling her body side to side. The angle of that run against gravity is the angle of the flowers from the sun."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_0.mp4",
+     "start": 5.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "And the longer she waggles, the further the flight. A few seconds of dance can mean three kilometres of wing.",
+    "Scientists call it the waggle dance, one of the only known animal signals that uses gravity as a compass."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_2.mp4",
+     "start": 5.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "The bees behind her read that angle with their antennae, catch the scent she carries, and fly straight to it."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_5.mp4",
+     "start": 1.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "One small insect, a dark hive, and a map made of movement. What would you say, if you had to describe a place without a single word?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/bee_3.mp4",
+     "start": 4.0
+    }
+   ]
+  }
+ ],
+ "title": "How Does One Bee Tell 10,000 Others Where the Flowers Are?",
+ "description": "placeholder",
+ "tags": [
+  "honey bee",
+  "bees",
+  "waggle dance",
+  "animal facts",
+  "science"
+ ]
+}
