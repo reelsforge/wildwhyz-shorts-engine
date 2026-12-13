@@ -1,0 +1,24 @@
+{
+ "slug": "snake",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {"sentences": ["This animal flicks its tongue at the air every second or two. It has no hands to hold a scent with. So how does a snake smell?"],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_0.mp4", "start": 0.5}]},
+  {"sentences": ["That flick is not a threat. The tongue is a collector, picking scent molecules out of the air and off the ground."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_3.mp4", "start": 0.5}]},
+  {"sentences": ["It carries them back inside the mouth and presses them against two pits in the roof of the mouth, an organ wired straight to the brain."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_4.mp4", "start": 0.5}]},
+  {"sentences": ["And the tongue is forked for a reason. Each tip samples a different side, so the snake can tell which direction the smell came from. Two nostrils it can flick into the air."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_1.mp4", "start": 0.5}]},
+  {"sentences": ["A hunting snake flicks faster, and a trail left on the ground is read the same way, touch by touch, until it ends at something worth eating."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_5.mp4", "start": 0.5}]},
+  {"sentences": ["So when one flicks its tongue at you, it is not threatening you. It is reading the air. What would you want to smell, if one flick could show you a whole trail?"],
+   "clips": [{"local": "/downloads/wwz/footage/pb/snake_0.mp4", "start": 4.0}]}
+ ],
+ "title": "How Does a Snake Smell Without a Nose It Can Use?",
+ "description": "placeholder",
+ "tags": ["snake","reptiles","animal facts","science"]
+}

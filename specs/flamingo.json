@@ -1,0 +1,24 @@
+{
+ "slug": "flamingo",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {"sentences": ["This bird spends hours standing on one leg. Not leaning on it. Balanced on it. How?"],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_0.mp4", "start": 0.5}]},
+  {"sentences": ["Flamingos feed in shallow water, and keeping one leg out of it keeps that leg warm. But that is only half the answer."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_1.mp4", "start": 0.5}]},
+  {"sentences": ["Researchers measured how much muscle a flamingo spends to stay upright on one leg. Almost none. The leg locks into place and the body simply balances on top of it."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_4.mp4", "start": 0.5}]},
+  {"sentences": ["They tested it on birds that had died. With no muscle working at all, the body still stood on one leg."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_2.mp4", "start": 0.5}]},
+  {"sentences": ["The reason is where the weight sits. The bird's centre of mass rests almost directly above the planted foot, so gravity holds it up instead of tipping it over."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_3.mp4", "start": 0.5}]},
+  {"sentences": ["A bird that stands by falling into balance. What else do we mistake for effort, when it is really design?"],
+   "clips": [{"local": "/downloads/wwz/footage/pb/flamingo_5.mp4", "start": 0.5}]}
+ ],
+ "title": "Why Does a Flamingo Stand on One Leg?",
+ "description": "placeholder",
+ "tags": ["flamingo","birds","animal facts","science"]
+}

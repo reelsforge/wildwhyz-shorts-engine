@@ -1,0 +1,83 @@
+{
+ "slug": "crocodile",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {
+   "sentences": [
+    "Only the eyes and the nostrils break the surface. Everything else stays under. Why would an animal hide almost all of itself?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_1.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "Because of where its face is built. A crocodile's eyes, ears and nostrils all sit on the top of its skull, so the body can sink out of sight in water that is barely deep enough to cover it."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_0.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "Out of the water it is heavy and slow. Lying like this, it is the reason everything else comes down to drink carefully."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_5.mp4",
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "It can hold the position a long time. Its heart slows, it uses very little oxygen, and it can wait far longer than the animals that need the water."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_5.mp4",
+     "start": 3.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "A clear membrane slides across the eye so it can see underwater, and flaps close the ears and nostrils, so almost nothing of it is exposed at all."
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_1.mp4",
+     "start": 6.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    "An animal that reduces itself to a pair of eyes and a pair of nostrils, and waits. What would you hide, if you only had to show two things?"
+   ],
+   "clips": [
+    {
+     "local": "/downloads/wwz/footage/pb/croc_0.mp4",
+     "start": 4.0
+    }
+   ]
+  }
+ ],
+ "title": "Why Does a Crocodile Show Only Its Eyes Above Water?",
+ "description": "placeholder",
+ "tags": [
+  "crocodile",
+  "reptiles",
+  "animal facts",
+  "science"
+ ]
+}

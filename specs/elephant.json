@@ -1,0 +1,24 @@
+{
+ "slug": "elephant",
+ "voice": "en-US-GuyNeural",
+ "rate": "+10%",
+ "music": "https://assets.mixkit.co/music/148/148.mp3",
+ "music_gain_db": -23,
+ "beats": [
+  {"sentences": ["This animal lives in some of the hottest places on earth, and it barely sweats. So how does it cool down? With its ears."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_2.mp4", "start": 0.5}]},
+  {"sentences": ["An African elephant's ears can be a metre and a half across, and they are thin, with a dense web of blood vessels close to the surface."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_1.mp4", "start": 0.5}]},
+  {"sentences": ["When the elephant flaps them, air moves across that skin and cools the blood inside. The cooled blood then flows back into the body, and the whole animal drops a little in temperature."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_0.mp4", "start": 0.5}]},
+  {"sentences": ["The ears are not just radiators. Spread wide, they make the animal look bigger, which is a warning. Held out and flapped, they also help a calf keep track of its mother."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_3.mp4", "start": 0.5}]},
+  {"sentences": ["And there is a clue in the map: elephant ears get smaller the further you go from the equator, because the hotter the home, the more radiator you need."],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_5.mp4", "start": 0.5}]},
+  {"sentences": ["An animal that cools itself with two enormous radiators. If you could not sweat, what would you evolve?"],
+   "clips": [{"local": "/downloads/wwz/footage/pb/elephant_4.mp4", "start": 0.5}]}
+ ],
+ "title": "Why Do Elephants Flap Their Ears?",
+ "description": "placeholder",
+ "tags": ["elephant","animal facts","science","africa"]
+}
